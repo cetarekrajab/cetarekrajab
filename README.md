@@ -1,6 +1,6 @@
 # Hi there, I'm Tarek Rajab 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarekrajab)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarek-rajab)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cetarekrajab@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=github&logoColor=white)](https://cetarekrajab.github.io)
 [![Location](https://img.shields.io/badge/Location-Gandhinagar%2C%20India-blue?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
