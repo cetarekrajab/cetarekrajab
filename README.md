@@ -17,15 +17,13 @@ I focus on building end-to-end Machine Learning pipelines, Deep Learning archite
 
 ### 🛠 Technical Stack & Toolkit
 
-```text
-├── Languages           : Python, SQL, C++, Java, R, C
-├── Deep Learning & CV  : PyTorch, TensorFlow, OpenCV, MediaPipe, Py-Feat, Hugging Face
-├── Machine Learning    : Scikit-Learn, Pandas, NumPy, Predictive Modeling, EDA
-├── Big Data & Cloud    : PySpark, AWS (S3, Data Lakes), Docker, Hadoop
-├── Web & Backend       : Flask, REST APIs, Streamlit, HTML/CSS, JavaScript
-├── Data Visualization  : Microsoft Power BI, Matplotlib
-└── Edge & Embedded     : ESP32 Microcontrollers, INMP441 MEMS, Wokwi, Signal Processing
-```
+* **Languages:** Python, SQL, C++, Java, R, C
+* **Deep Learning & CV:** PyTorch, TensorFlow, OpenCV, MediaPipe, Py-Feat, Hugging Face
+* **Machine Learning:** Scikit-Learn, Pandas, NumPy, Predictive Modeling, EDA
+* **Big Data & Cloud:** PySpark, AWS (S3, Data Lakes), Docker, Hadoop
+* **Web & Backend:** Flask, REST APIs, Streamlit, HTML/CSS, JavaScript
+* **Data Visualization:** Microsoft Power BI, Matplotlib
+* **Edge & Embedded:** ESP32 Microcontrollers, INMP441 MEMS, Wokwi, Signal Processing
 
 ---
 
@@ -34,7 +32,7 @@ I focus on building end-to-end Machine Learning pipelines, Deep Learning archite
 #### 1. 🧠 [Automated-Pain-Intensity-Estimation](https://github.com/cetarekrajab/Automated-Pain-Intensity-Estimation)
 * **Domain:** Computer Vision & Deep Learning
 * **Tech:** PyTorch, OpenCV, Py-Feat, MediaPipe, Streamlit, Python
-* **Impact:** Extracted 20 Facial Action Unit (AU) intensity features from BioVid Part B video frames. Built a 4-class PyTorch MLP classifier ($C_0$–$C_3$) enforcing strict subject-isolated cross-validation (`subject_split.json`) and deployed a Streamlit visual analytics dashboard.
+* **Impact:** Extracted 20 Facial Action Unit (AU) intensity features from BioVid Part B video frames. Built a 4-class PyTorch MLP classifier (C0 to C3) enforcing strict subject-isolated cross-validation (`subject_split.json`) and deployed a Streamlit visual analytics dashboard.
 
 #### 2. 🎮 [TiltCheck](https://github.com/cetarekrajab/TiltCheck)
 * **Domain:** Natural Language Processing (NLP) & Transformers
@@ -79,8 +77,8 @@ I focus on building end-to-end Machine Learning pipelines, Deep Learning archite
 ### 📊 GitHub Activity & Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cetarekrajab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="Tarek's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cetarekrajab&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=cetarekrajab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="Tarek's GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=cetarekrajab&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
 </p>
 
 ---
