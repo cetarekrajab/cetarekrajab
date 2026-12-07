@@ -34,7 +34,7 @@ I focus on building end-to-end Machine Learning pipelines, Deep Learning archite
 * **Tech:** PyTorch, OpenCV, Py-Feat, MediaPipe, Streamlit, Python
 * **Impact:** Extracted 20 Facial Action Unit (AU) intensity features from BioVid Part B video frames. Built a 4-class PyTorch MLP classifier (C0 to C3) enforcing strict subject-isolated cross-validation (`subject_split.json`) and deployed a Streamlit visual analytics dashboard.
 
-#### 2. 🎮 [TiltCheck](https://github.com/cetarekrajab/TiltCheck)
+#### 2. 🎮 [TiltCheck](https://github.com/cetarekrajab/TiltCheck-Esports-Toxicity-Classifier)
 * **Domain:** Natural Language Processing (NLP) & Transformers
 * **Tech:** PyTorch, Hugging Face Transformers, DistilRoBERTa, Scikit-Learn, Python
 * **Impact:** 7-label multi-class toxicity classifier for competitive gaming chat. Benchmarked TF-IDF baselines against fine-tuned DistilRoBERTa-base models using weighted loss functions for extreme class imbalance.
